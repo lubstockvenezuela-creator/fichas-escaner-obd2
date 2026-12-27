@@ -1,6 +1,6 @@
 # Fichas de códigos OBD2 en español
 
-Códigos de falla y fichas de diagnóstico que descarga la aplicación Escáner Profesional Santoyo.
+Códigos de falla y fichas de diagnóstico que descarga la aplicación Santoyo Autoscan.
 
 - `codigos.json`: 179 códigos genéricos y 2745 códigos propios de marca. Cada definición cita su fuente.
 - La aplicación instala el archivo solo si todas las fichas son válidas y el número `edicion` es mayor que el que ya tiene.
